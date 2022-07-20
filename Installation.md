@@ -31,7 +31,7 @@
 If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependencies](https://github.com/moloch--/RootTheBox/wiki/Dependencies) manually, or at least until I get around to improving the setup script. 
 
 ## Database Setup
-Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
+Root the Box supports MySQL, SQLite, and Postgres.
 
 ### MySQL
 1. Login to mysql ```sudo mysql -u root -p```
