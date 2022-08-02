@@ -26,6 +26,8 @@ Update your container
 _Note: If running Windows, you may need to share your drive for the Linux container under [docker application settings](https://docs.docker.com/docker-for-windows/#shared-drives)._
 ```
 docker-compose up
+or if using v2
+docker compose up
 ```
 Site: `http://localhost:8888`
 
