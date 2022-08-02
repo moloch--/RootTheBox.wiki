@@ -28,7 +28,7 @@
 #### Direct installation
 1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
 
-If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependencies](https://github.com/moloch--/RootTheBox/wiki/Dependencies) manually, or at least until I get around to improving the setup script. 
+If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependencies](https://github.com/moloch--/RootTheBox/wiki/Dependencies) manually, or at least until I get around to improving the setup script.  On Windows, memcached needs to be manually downloaded and run prior to launching the framework.
 
 ## Database Setup
 Root the Box supports MySQL, SQLite, and Postgres.
