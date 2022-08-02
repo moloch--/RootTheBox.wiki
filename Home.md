@@ -9,7 +9,7 @@
 * [Configuration File Details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details)
 
 ### Sucky CTFs suck
-* [The Many Maxims of Maximally Effective CTFs](http://captf.com/maxims.html)
+* [The Many Maxims of Maximally Effective CTFs](https://web.archive.org/web/20201212081922/http://captf.com/maxims.html)
 * [PPP - Suggestions for running a CTF](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown)
 
 ### Challenge Resources
