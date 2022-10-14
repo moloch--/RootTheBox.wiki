@@ -374,6 +374,11 @@ Enabling this feature will set the game to follow the storyline of Morris, an em
 
 This selection determines the visibility of the scoreboard menu and pages.  It will take three strings "public", "players", or "admins". The scoreboard can be visible to all visitors (public), to authenticated users (players), or only to administrators (admins).
 
+### scoreboard_lazy_update
+> Boolean
+
+Default is False.  This setting is intended to improve performance on large scale games, where many users are regularly refreshing the scoreboard.  When the scoreboard is updated, RootTheBox will normally run a gamestate update, but this should be unnecessary.  Normally there is no harm doing the update - it just gives another opportunity to keep the cache fresh.  However on larger games, query times increase and the update can become excessive and reduce performance.  Setting scoreboard_lazy_update to True will skip the gamestate update on scoreboard refresh.
+
 ### dynamic_flag_value
 > Boolean
 
