@@ -31,7 +31,6 @@ Default theme .css file, these are located in __static/css/themes/__.
 > Boolean
 
 Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if you want it.
-**NOTE:** Enabling this feature also enables the Strict-Transport-Security HTTP header! 
 
 ### certfile
 > String
