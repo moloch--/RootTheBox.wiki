@@ -459,3 +459,15 @@ Generate teams by name ('My team','Another team') `--generate_team="My Team", "T
 > Integer
 
 Number of teams to generate (team 1, team 2, etc)  `--generate_teams=N` Generates N numbered teams. e.g. "Team 1", "Team 2" ...
+
+# [Anti-bruteforce]
+
+### automatic_ban
+> Boolean
+
+Configures the option to automatically ban brute-force attempts
+
+### blacklist_threshold
+> Integer
+
+Sets the threshold for the automatic ban
