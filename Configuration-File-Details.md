@@ -223,6 +223,11 @@ Admin account password for the game's RocketChat server.  This allows integratio
 
 The game name which appears in Web UI. This can also be configured in the administrative interface.
 
+### game_version
+> String
+
+Optional version control for keeping track of challenge changes
+
 ### ctf_logo
 > String
 
