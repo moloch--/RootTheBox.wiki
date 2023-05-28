@@ -157,7 +157,7 @@ Used for SASL authentication
 ### use_recaptcha
 > Boolean
 
-Enable/disable the use of ReCAPTCHA for updating user bank account passwords.
+Enable/disable the use of ReCAPTCHA for registration, login, and updating user bank account passwords.
 
 ### recaptcha_api_key
 > String
