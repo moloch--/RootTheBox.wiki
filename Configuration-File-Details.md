@@ -273,6 +273,11 @@ The maximum number of players which can join any one team. This can also be conf
 
 Enabling this feature will set the game and scoreboard up for team competitive play (Team Mode).  If this option is disabled, the game is set up for individual competitive play (Player Mode). This can also be configured in the administrative interface.
 
+### player_use_handle
+> Boolean
+
+When in individual competitive play (Player Mode), disabling this feature will tell the game to use the `playername` on the scoreboard, instead of the player's handle.  Default is True to use the handle.
+
 ### show_mvp
 > Boolean
 
